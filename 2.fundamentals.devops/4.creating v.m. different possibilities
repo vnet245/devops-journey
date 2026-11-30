@@ -14,4 +14,22 @@ aws gui
 aws template
 aws scripts from api
 
+aws cli commands
+
+shell commands 
+
+file-navigation
+file editing
+permissions
+
+use of set -x debug mode in script
+use of set -e debug mode in script
+use of set -o debug mode in script
+
+use of comments and top banner in script 
+
+date command sending output to stdin
+ctrl + tab -->
+
+
 
