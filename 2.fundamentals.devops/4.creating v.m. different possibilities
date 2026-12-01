@@ -29,7 +29,23 @@ use of set -o debug mode in script
 use of comments and top banner in script 
 
 date command sending output to stdin
-ctrl + tab -->
 
+curl vs wget
+find 
+
+sudo su -
+sudo -i
+###########################
+if else
+if [ expression1  ]
+then
+    #statement if expression1 is true
+elif [ expression1 ]
+then
+    #statement if expression2 is true
+else
+    #statement3
+fi
+##########################
 
 
